@@ -15,3 +15,4 @@ pages with infomation:
 https://www.arbutus.ecogium.fr/fr/the-boat/electronic-equipment/barograph-arbutus/
 http://www.antarctic-adventures.de/projects.html#Barograph
 https://github.com/PauloDevelo/Barograph
+https://www.elektormagazine.de/labs/barograph-with-arduino-and-22-tft-screen
